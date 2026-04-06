@@ -1,16 +1,16 @@
 
-## ✈️ Airlines Delay Analysis Dashboard
-# 📌 Project Overview
+# ✈️ Airlines Delay Analysis Dashboard
+## 📌 Project Overview
 
 As a final step of my Power BI learning journey, I worked on a real-world case study from Kaggle: Airlines Delay Analysis.
 This project focuses on analyzing airline performance, delays, and operational efficiency through data cleaning, modeling, and interactive dashboards.
 
-# 🔗 Dataset
+## 🔗 Dataset
 
-# 👉 Dataset Link:
+## 👉 Dataset Link:
 (https://www.kaggle.com/datasets/giovamata/airlinedelaycauses?select-DelayedFlights.csv)]
 
-# 📊 Dashboard Preview
+## 📊 Dashboard Preview
 
 👉 View Dashboard / Screenshots:
 <img width="1366" height="728" alt="landing page" src="https://github.com/user-attachments/assets/d1fedfb1-7d8f-4953-a6bd-d6c3fb231e63" />
@@ -24,7 +24,7 @@ This project focuses on analyzing airline performance, delays, and operational e
 
 
 
-# 🧹 Data Cleaning (Python)
+## 🧹 Data Cleaning (Python)
 
 Due to the large size of the dataset, data preprocessing was performed using Python:
 
@@ -33,7 +33,7 @@ Removing irrelevant and incorrect columns
 Correcting data types
 Handling missing values
 Removing duplicates
-# 📊 Data Modeling & DAX Measures
+## 📊 Data Modeling & DAX Measures
 
 The following key measures were created using DAX:
 
@@ -41,7 +41,7 @@ AvgArrDelay
 AvgDepDelay
 Delayed Flights
 Total Flights
-# 📈 Dashboard Structure & Insights
+## 📈 Dashboard Structure & Insights
 🟢 Overview Page
 
 Features:
@@ -78,12 +78,12 @@ Insights:
 Total Flights by Origin
 Average Taxi-Out Time by Origin
 Total Flights by Day of Week
-# 🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies
 Python (Pandas, NumPy)
 Power BI
 DAX
 Data Modeling (Star Schema)
-# 🚀 Key Learnings
+## 🚀 Key Learnings
 Handling large datasets using Python
 Building an end-to-end data analysis workflow
 Designing interactive dashboards in Power BI
